@@ -139,30 +139,30 @@ main section[id] { scroll-margin-top: 110px; }
   height: auto;
 }
 .project-banner-mask,
-.project-banner-caritas,
-.project-banner-partner {
+.project-banner-logos {
   position: absolute;
 }
 .project-banner-mask {
-  left: 42.18%;
-  top: 10.31%;
-  width: 15.64%;
-  height: 8.87%;
+  left: 42%;
+  top: 10%;
+  width: 16%;
+  height: 9.4%;
   background: #fef9eb;
 }
-.project-banner-caritas {
-  left: 32.55%;
-  top: 10.79%;
-  width: 15.18%;
-  height: 7.91%;
-  background: url(img/pd-banner.webp) 49.95% 11.72% / 658.68% auto no-repeat;
+.project-banner-logos {
+  top: 10.2%;
+  left: 29.7%;
+  width: 35.5%;
+  display: grid;
+  grid-template-columns: minmax(0, 170fr) minmax(0, 207fr);
+  align-items: center;
+  gap: 4%;
 }
-.project-banner-partner {
-  left: 49.09%;
-  top: 10.6%;
-  width: 17%;
+.project-banner-logos img {
+  width: 100%;
   height: auto;
-  padding-left: 1.4%;
+}
+.project-banner-logos .project-banner-partner {
+  padding-left: 8%;
   border-left: 1px solid rgba(0, 131, 203, .45);
-  box-sizing: content-box;
 }
