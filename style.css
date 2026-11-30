@@ -205,3 +205,19 @@ main section[id] { scroll-margin-top: 110px; }
 @media (max-width: 767.8px) {
   :is(#about, #work, #why, #join) h2 { font-size: 28px; }
 }
+
+#work { background: #fff9eb; }
+#work > .patsvg { opacity: .5; }
+#work .sec-head {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 16px clamp(12px, 4vw, 36px);
+  background: #fff9eb;
+  text-align: center;
+}
+#work .cards {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 760px;
+  margin-inline: auto;
+}
