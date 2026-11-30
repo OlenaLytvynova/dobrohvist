@@ -73,14 +73,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 
 .page-head{background:var(--blue);color:var(--on-blue);position:relative;overflow:hidden}
-.page-head .wrap{padding-block:56px 64px;position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;align-items:end}
+.page-head .wrap { position: relative; z-index: 1; min-height: 510px; padding-block: 56px; display: grid; place-items: center; align-content: center; gap: 28px; text-align: center; }
 .page-head .eyebrow{color:var(--yellow)}
 .page-head h1{margin-top:10px}
 .page-head .lead{color:rgba(255,255,255,.9);margin-top:16px}
 .page-head .crumbs{font-size:14px;margin-bottom:18px;opacity:.9}
 .page-head .crumbs a{color:#fff}
 .page-head .motif{width:200px;justify-self:end;background:#fff;border-radius:50%;padding:22px;aspect-ratio:1;object-fit:contain}
-@media (max-width:760px){.page-head .wrap{grid-template-columns:1fr;padding-block:40px 44px}.page-head .motif{display:none}}
 
 .sec{padding-block:72px}
 .sec.alt{background:var(--paper-2)}
@@ -112,7 +111,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .page-head>.wrap{position:relative;z-index:1}
 .nav > a.btn { color: var(--on-blue); border-radius: 999px; padding: 9px 16px; }
 .nav > a.btn:hover { background: var(--blue-deep); }
-.page-head .wrap { align-items: center; }
+
 .page-head .btn, .quote-band .btn { margin-top: 24px; }
 .columns { display: grid; grid-template-columns: minmax(0, .65fr) minmax(0, 1fr); gap: 32px; }
 .section-copy p + p { margin-top: 16px; }
@@ -125,7 +124,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 main section[id] { scroll-margin-top: 110px; }
 @media (max-width: 760px) {
   .columns, .quote-band .wrap { grid-template-columns: minmax(0, 1fr); }
-  .page-head .motif { display: block; width: 126px; justify-self: start; padding: 15px; }
+
   .quote-band img { width: 84px; }
 }
 
@@ -165,4 +164,26 @@ main section[id] { scroll-margin-top: 110px; }
 .project-banner-logos .project-banner-partner {
   padding-left: 8%;
   border-left: 1px solid rgba(0, 131, 203, .45);
+}
+
+.page-head h1 {
+  font-family: "Nunito", ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.125rem, 7.5vw, 6.875rem);
+  line-height: 1.05;
+}
+.page-head .lead { margin-inline: auto; }
+.page-head .motif { width: 126px; justify-self: center; padding: 15px; }
+@media (min-width: 1180px) {
+  .page-head .motif {
+    position: absolute;
+    inset-inline-end: 16px;
+    inset-block-start: 50%;
+    transform: translateY(-50%);
+    width: 160px;
+  }
+}
+@media (max-width: 600px) {
+  .page-head .wrap { min-height: 470px; padding-block: 40px; }
+  .page-head h1 { font-size: clamp(1.75rem, 9.2vw, 3.5rem); }
 }
