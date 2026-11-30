@@ -208,16 +208,20 @@ main section[id] { scroll-margin-top: 110px; }
 
 #work { background: #fff9eb; }
 #work > .patsvg { opacity: .5; }
+#work > .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, .65fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
 #work .sec-head {
   width: fit-content;
   max-width: 100%;
-  margin-inline: auto;
-  padding: 16px clamp(12px, 4vw, 36px);
+  margin: 0;
+  padding: 16px 0;
   background: #fff9eb;
-  text-align: center;
 }
-#work .cards {
-  grid-template-columns: minmax(0, 1fr);
-  max-width: 760px;
-  margin-inline: auto;
+#work .cards { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 760px) {
+  #work > .wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 }
