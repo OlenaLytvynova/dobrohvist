@@ -128,3 +128,41 @@ main section[id] { scroll-margin-top: 110px; }
   .page-head .motif { display: block; width: 126px; justify-self: start; padding: 15px; }
   .quote-band img { width: 84px; }
 }
+
+.project-banner {
+  position: relative;
+  width: min(1100px, calc(100% - 32px));
+  margin: clamp(16px, 3vw, 40px) auto clamp(20px, 4vw, 48px);
+}
+.project-banner-art {
+  width: 100%;
+  height: auto;
+}
+.project-banner-mask,
+.project-banner-caritas,
+.project-banner-partner {
+  position: absolute;
+}
+.project-banner-mask {
+  left: 42.18%;
+  top: 10.31%;
+  width: 15.64%;
+  height: 8.87%;
+  background: #fef9eb;
+}
+.project-banner-caritas {
+  left: 32.55%;
+  top: 10.79%;
+  width: 15.18%;
+  height: 7.91%;
+  background: url(img/pd-banner.webp) 49.95% 11.72% / 658.68% auto no-repeat;
+}
+.project-banner-partner {
+  left: 49.09%;
+  top: 10.6%;
+  width: 17%;
+  height: auto;
+  padding-left: 1.4%;
+  border-left: 1px solid rgba(0, 131, 203, .45);
+  box-sizing: content-box;
+}
