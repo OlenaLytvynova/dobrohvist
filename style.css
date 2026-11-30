@@ -195,12 +195,7 @@ main section[id] { scroll-margin-top: 110px; }
   color: var(--blue);
 }
 
-#join h2 {
-  width: fit-content;
-  max-width: 100%;
-  padding: .25em .4em;
-  background: var(--paper);
-}
+#join h2 { color: var(--on-blue); }
 
 @media (max-width: 767.8px) {
   :is(#about, #work, #why, #join) h2 { font-size: 28px; }
