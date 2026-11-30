@@ -177,3 +177,31 @@ main section[id] { scroll-margin-top: 110px; }
   .page-head .wrap { min-height: 470px; padding-block: 40px; }
   .page-head h1 { font-size: clamp(1.75rem, 9.2vw, 3.5rem); }
 }
+
+@font-face {
+  font-family: "Solomon Sans";
+  src: url("fonts/SolomonSans-Black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+:is(#about, #work, #why, #join) h2 {
+  font-family: "Solomon Sans", var(--font);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+#join h2 {
+  width: fit-content;
+  max-width: 100%;
+  padding: .25em .4em;
+  background: var(--paper);
+}
+
+@media (max-width: 767.8px) {
+  :is(#about, #work, #why, #join) h2 { font-size: 28px; }
+}
