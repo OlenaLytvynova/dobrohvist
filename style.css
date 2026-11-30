@@ -75,7 +75,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .page-head{background:var(--blue);color:var(--on-blue);position:relative;overflow:hidden}
 .page-head .wrap { position: relative; z-index: 1; min-height: 510px; padding-block: 56px; display: grid; place-items: center; align-content: center; gap: 28px; text-align: center; }
 .page-head .eyebrow{color:var(--yellow)}
-.page-head .lead{color:rgba(255,255,255,.9)}
+.page-head .lead{color:rgba(255,255,255,.9);font-size:1.5em}
 
 .sec{padding-block:72px}
 .sec.alt{background:var(--paper-2)}
