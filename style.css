@@ -71,8 +71,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     margin-left: auto;
     padding: 0;
     background: transparent;
-    border: 1px solid var(--line);
-    border-radius: 999px;
+    border: 0;
     color: var(--ink);
     cursor: pointer;
   }
