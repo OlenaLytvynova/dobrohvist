@@ -269,3 +269,8 @@ main section[id] { scroll-margin-top: 110px; }
 @media (max-width: 760px) {
   #join .join-profile { margin-top: 30px; }
 }
+
+@media (min-width: 761px) {
+  #join .join-profile .section-copy { align-self: center; }
+  #join .join-profile .section-copy > p:first-child { text-align: center; }
+}
