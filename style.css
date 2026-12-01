@@ -261,3 +261,11 @@ main section[id] { scroll-margin-top: 110px; }
   }
   #join .join-portrait { width: 65%; }
 }
+
+#join .join-bird {
+  grid-column: 1 / -1;
+  justify-self: center;
+}
+@media (max-width: 760px) {
+  #join .join-profile { margin-top: 30px; }
+}
