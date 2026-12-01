@@ -251,3 +251,13 @@ main section[id] { scroll-margin-top: 110px; }
   main .sec, main .quote-band { font-size: 19px; }
   .page-head .lead { font-size: calc(1.5em + 2px); }
 }
+
+@media (max-width: 760px) {
+  #join { text-align: center; }
+  #join .join-profile {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: 28px;
+  }
+  #join .join-portrait { width: 65%; }
+}
