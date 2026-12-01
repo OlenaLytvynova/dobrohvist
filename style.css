@@ -275,3 +275,9 @@ main section[id] { scroll-margin-top: 110px; }
   #join .join-profile .section-copy { align-self: center; }
   #join .join-profile .section-copy > p:first-child { text-align: center; }
 }
+
+#work .work-pattern-mobile { display: none; }
+@media (max-width: 760px) {
+  #work .work-pattern-wide { display: none; }
+  #work .work-pattern-mobile { display: inline; }
+}
